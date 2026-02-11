@@ -49,7 +49,7 @@ Implementamos um sistema de vigilância que:
 
 1. **Clone o repositório:**
 ```bash
-git clone https://github.com/seu-usuario/secure-coding-and-testing-demo.git
+git clone https://github.com/bernardooduarte/secure-coding-and-testing-demo.git
 ```
 2. **Configure o Banco de Dados:** Ajuste as credenciais do PostgreSQL no `application.properties`.
 3. **Configure o E-mail:** Adicione suas credenciais SMTP (ex: Mailtrap ou Gmail App Password).

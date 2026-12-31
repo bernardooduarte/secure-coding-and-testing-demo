@@ -1,10 +1,10 @@
 # 🛡️ Secure Coding and Testing Demo
 
-Este projeto é uma demonstração de práticas recomendadas de **Segurança Ativa**, **Auditoria de Eventos** e **Observabilidade** em uma aplicação Java com Spring Boot 3. O foco principal é o monitoramento de tentativas de acesso indevido e a resposta automática a incidentes.
+Este projeto é uma demonstração de práticas recomendadas de **Segurança Ativa**, **Auditoria de Eventos** e **Observabilidade** em uma aplicação Java com Spring Boot 4. O foco principal é o monitoramento de tentativas de acesso indevido e a resposta automática a incidentes.
 
 ## 🚀 Tecnologias Utilizadas
 
-* **Java 25** & **Spring Boot 4.0.2**
+* **Java 17** ou superior e **Spring Boot 4**
 * **Spring Security**: Autenticação e Autorização.
 * **Spring Data JPA**: Persistência com **PostgreSQL**.
 * **Logback + Logstash Encoder**: Geração de logs estruturados em JSON.
@@ -51,12 +51,20 @@ Implementamos um sistema de vigilância que:
 ```bash
 git clone https://github.com/bernardooduarte/secure-coding-and-testing-demo.git
 ```
-2. **Configure o Banco de Dados:** Ajuste as credenciais do PostgreSQL no `application.properties`.
-3. **Configure o E-mail:** Adicione suas credenciais SMTP (ex: Mailtrap ou Gmail App Password).
+2. **Configure o Banco de Dados:** Crie o banco no PostgreSQL e defina `DB_PASSWORD`. As demais variáveis estão em `.env.example`.
+3. **Configure o E-mail:** Defina `MAIL_USERNAME`, `MAIL_PASSWORD` e `ALERT_RECIPIENT`. Sem destinatário, o alerta fica só no log. Nunca grave credenciais no repositório.
 4. **Execute a aplicação:**
 ```bash
 mvn spring-boot:run
 ```
+
+## 🧪 Testes
+
+```bash
+mvn test
+```
+
+Usam banco H2 em memória e e-mail simulado; não precisam de PostgreSQL nem de SMTP.
 
 ## 📈 Próximos Passos
 
